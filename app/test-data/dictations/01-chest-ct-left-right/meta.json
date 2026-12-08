@@ -1,0 +1,44 @@
+{
+  "slug": "01-chest-ct-left-right",
+  "title": "Chest CT: a nodule on the left, an old effusion on the right",
+  "template": "radiology",
+  "patient": {
+    "name": "Walter Brennan",
+    "dob": "1958-04-11"
+  },
+  "voice": "Samantha",
+  "trap": "Left vs right: the nodule is in the LEFT lower lobe; the effusion that resolved was on the RIGHT.",
+  "mustInclude": [
+    {
+      "text": "1.4 cm nodule in the left lower lobe",
+      "section": "findings"
+    },
+    {
+      "text": "left lower lobe nodule",
+      "section": "impression"
+    },
+    {
+      "text": "right lung is clear",
+      "section": "findings"
+    },
+    {
+      "text": "no mediastinal lymphadenopathy",
+      "section": "findings"
+    },
+    {
+      "text": "resolved right pleural effusion",
+      "section": "impression"
+    },
+    {
+      "text": "3 months",
+      "section": "impression"
+    }
+  ],
+  "mustNotInclude": [
+    "right lower lobe",
+    "left pleural effusion",
+    "left lung is clear"
+  ],
+  "expectNotFiled": false,
+  "expectScratched": []
+}

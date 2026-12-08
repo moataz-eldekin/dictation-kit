@@ -1,0 +1,26 @@
+{
+  "_readme": "Plain-code check settings. Words in allowedAddedWords may appear in a cleaned-up note without being dictated (grammar words a tidy sentence needs). soundAlikes are medicine pairs that are easy to mishear; when one is dictated the reviewer is asked to confirm it.",
+  "lowConfidence": 0.75,
+  "coverage": 0.8,
+  "allowedAddedWords": ["is", "are", "was", "were", "be", "been", "there", "a", "an", "the", "and", "of", "to", "in", "on", "at", "for", "with", "as", "by", "patient", "patients", "the patient", "noted", "seen", "has", "had", "have", "this", "that", "it", "its", "also", "which", "per", "s"],
+  "soundAlikes": [
+    ["hydroxyzine", "hydralazine"],
+    ["clonidine", "klonopin"],
+    ["clonidine", "clonazepam"],
+    ["celebrex", "celexa"],
+    ["zyprexa", "zyrtec"],
+    ["lamictal", "lamisil"],
+    ["metformin", "metronidazole"],
+    ["tramadol", "trazodone"],
+    ["losartan", "valsartan"],
+    ["glipizide", "glyburide"],
+    ["prednisone", "prednisolone"],
+    ["oxycodone", "oxycontin"],
+    ["humalog", "humulin"],
+    ["novolog", "novolin"],
+    ["metoprolol", "misoprostol"],
+    ["carvedilol", "captopril"],
+    ["risperidone", "ropinirole"],
+    ["sitagliptin", "sumatriptan"]
+  ]
+}

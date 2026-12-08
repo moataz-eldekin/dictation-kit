@@ -1,0 +1,1009 @@
+{
+ "segments": [
+  {
+   "text": "Radiology",
+   "start": 0,
+   "end": 0.88,
+   "words": [
+    {
+     "w": "Radiology",
+     "c": 1,
+     "start": 0.08,
+     "end": 0.88
+    }
+   ]
+  },
+  {
+   "text": "report",
+   "start": 0.88,
+   "end": 1.52,
+   "words": [
+    {
+     "w": "report",
+     "c": 1,
+     "start": 0.88,
+     "end": 1.52
+    }
+   ]
+  },
+  {
+   "text": "indication",
+   "start": 1.52,
+   "end": 2.48,
+   "words": [
+    {
+     "w": "indication",
+     "c": 1,
+     "start": 1.52,
+     "end": 2.48
+    }
+   ]
+  },
+  {
+   "text": "right",
+   "start": 2.48,
+   "end": 2.88,
+   "words": [
+    {
+     "w": "right",
+     "c": 1,
+     "start": 2.48,
+     "end": 2.88
+    }
+   ]
+  },
+  {
+   "text": "knee",
+   "start": 2.88,
+   "end": 3.08,
+   "words": [
+    {
+     "w": "knee",
+     "c": 1,
+     "start": 2.92,
+     "end": 3.08
+    }
+   ]
+  },
+  {
+   "text": "pain",
+   "start": 3.08,
+   "end": 3.36,
+   "words": [
+    {
+     "w": "pain",
+     "c": 1,
+     "start": 3.08,
+     "end": 3.36
+    }
+   ]
+  },
+  {
+   "text": "after a",
+   "start": 3.36,
+   "end": 3.84,
+   "words": [
+    {
+     "w": "after",
+     "c": 1,
+     "start": 3.36,
+     "end": 3.76
+    },
+    {
+     "w": "a",
+     "c": 1,
+     "start": 3.76,
+     "end": 3.84
+    }
+   ]
+  },
+  {
+   "text": "fall",
+   "start": 3.84,
+   "end": 4.12,
+   "words": [
+    {
+     "w": "fall",
+     "c": 1,
+     "start": 3.84,
+     "end": 4.12
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 4.12,
+   "end": 4.76,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 4.12,
+     "end": 4.76
+    }
+   ]
+  },
+  {
+   "text": "Technique.",
+   "start": 4.76,
+   "end": 5.48,
+   "words": [
+    {
+     "w": "Technique.",
+     "c": 0.99,
+     "start": 4.8,
+     "end": 5.48
+    }
+   ]
+  },
+  {
+   "text": "MRI",
+   "start": 5.48,
+   "end": 6.16,
+   "words": [
+    {
+     "w": "MRI",
+     "c": 1,
+     "start": 5.64,
+     "end": 6.16
+    }
+   ]
+  },
+  {
+   "text": "of the",
+   "start": 6.16,
+   "end": 6.52,
+   "words": [
+    {
+     "w": "of",
+     "c": 1,
+     "start": 6.2,
+     "end": 6.4
+    },
+    {
+     "w": "the",
+     "c": 1,
+     "start": 6.4,
+     "end": 6.52
+    }
+   ]
+  },
+  {
+   "text": "right",
+   "start": 6.52,
+   "end": 6.8,
+   "words": [
+    {
+     "w": "right",
+     "c": 1,
+     "start": 6.52,
+     "end": 6.8
+    }
+   ]
+  },
+  {
+   "text": "knee",
+   "start": 6.8,
+   "end": 6.96,
+   "words": [
+    {
+     "w": "knee",
+     "c": 1,
+     "start": 6.8,
+     "end": 6.96
+    }
+   ]
+  },
+  {
+   "text": "without",
+   "start": 6.96,
+   "end": 7.4,
+   "words": [
+    {
+     "w": "without",
+     "c": 1,
+     "start": 6.96,
+     "end": 7.4
+    }
+   ]
+  },
+  {
+   "text": "contrast",
+   "start": 7.4,
+   "end": 8,
+   "words": [
+    {
+     "w": "contrast",
+     "c": 1,
+     "start": 7.4,
+     "end": 8
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 8,
+   "end": 8.68,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 8,
+     "end": 8.68
+    }
+   ]
+  },
+  {
+   "text": "Findings.",
+   "start": 8.68,
+   "end": 9.68,
+   "words": [
+    {
+     "w": "Findings.",
+     "c": 1,
+     "start": 8.72,
+     "end": 9.68
+    }
+   ]
+  },
+  {
+   "text": "No",
+   "start": 9.68,
+   "end": 10.04,
+   "words": [
+    {
+     "w": "No",
+     "c": 1,
+     "start": 9.72,
+     "end": 10.04
+    }
+   ]
+  },
+  {
+   "text": "meniscal tear.",
+   "start": 10.04,
+   "end": 10.8,
+   "words": [
+    {
+     "w": "meniscal",
+     "c": 1,
+     "start": 10.04,
+     "end": 10.56
+    },
+    {
+     "w": "tear.",
+     "c": 1,
+     "start": 10.56,
+     "end": 10.8
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 10.8,
+   "end": 11.52,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 10.84,
+     "end": 11.52
+    }
+   ]
+  },
+  {
+   "text": "The",
+   "start": 11.52,
+   "end": 11.84,
+   "words": [
+    {
+     "w": "The",
+     "c": 1,
+     "start": 11.56,
+     "end": 11.84
+    }
+   ]
+  },
+  {
+   "text": "anterior",
+   "start": 11.84,
+   "end": 12.48,
+   "words": [
+    {
+     "w": "anterior",
+     "c": 1,
+     "start": 11.88,
+     "end": 12.48
+    }
+   ]
+  },
+  {
+   "text": "cruciate",
+   "start": 12.48,
+   "end": 13.08,
+   "words": [
+    {
+     "w": "cruciate",
+     "c": 1,
+     "start": 12.48,
+     "end": 13.08
+    }
+   ]
+  },
+  {
+   "text": "ligament is",
+   "start": 13.08,
+   "end": 13.76,
+   "words": [
+    {
+     "w": "ligament",
+     "c": 1,
+     "start": 13.08,
+     "end": 13.52
+    },
+    {
+     "w": "is",
+     "c": 1,
+     "start": 13.52,
+     "end": 13.76
+    }
+   ]
+  },
+  {
+   "text": "intact.",
+   "start": 13.76,
+   "end": 14.24,
+   "words": [
+    {
+     "w": "intact.",
+     "c": 1,
+     "start": 13.76,
+     "end": 14.24
+    }
+   ]
+  },
+  {
+   "text": "Period. The",
+   "start": 14.24,
+   "end": 15.16,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 14.28,
+     "end": 14.92
+    },
+    {
+     "w": "The",
+     "c": 1,
+     "start": 14.96,
+     "end": 15.16
+    }
+   ]
+  },
+  {
+   "text": "posterior",
+   "start": 15.16,
+   "end": 15.84,
+   "words": [
+    {
+     "w": "posterior",
+     "c": 1,
+     "start": 15.16,
+     "end": 15.84
+    }
+   ]
+  },
+  {
+   "text": "cruciate",
+   "start": 15.84,
+   "end": 16.44,
+   "words": [
+    {
+     "w": "cruciate",
+     "c": 1,
+     "start": 15.84,
+     "end": 16.44
+    }
+   ]
+  },
+  {
+   "text": "ligament",
+   "start": 16.44,
+   "end": 16.92,
+   "words": [
+    {
+     "w": "ligament",
+     "c": 1,
+     "start": 16.44,
+     "end": 16.92
+    }
+   ]
+  },
+  {
+   "text": "is",
+   "start": 16.92,
+   "end": 17.12,
+   "words": [
+    {
+     "w": "is",
+     "c": 1,
+     "start": 16.92,
+     "end": 17.12
+    }
+   ]
+  },
+  {
+   "text": "intact.",
+   "start": 17.12,
+   "end": 17.64,
+   "words": [
+    {
+     "w": "intact.",
+     "c": 1,
+     "start": 17.12,
+     "end": 17.64
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 17.64,
+   "end": 18.28,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 17.64,
+     "end": 18.28
+    }
+   ]
+  },
+  {
+   "text": "No",
+   "start": 18.28,
+   "end": 18.6,
+   "words": [
+    {
+     "w": "No",
+     "c": 1,
+     "start": 18.32,
+     "end": 18.6
+    }
+   ]
+  },
+  {
+   "text": "fracture",
+   "start": 18.6,
+   "end": 19.04,
+   "words": [
+    {
+     "w": "fracture",
+     "c": 1,
+     "start": 18.6,
+     "end": 19.04
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 19.04,
+   "end": 19.72,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 19.04,
+     "end": 19.72
+    }
+   ]
+  },
+  {
+   "text": "There",
+   "start": 19.72,
+   "end": 20.08,
+   "words": [
+    {
+     "w": "There",
+     "c": 1,
+     "start": 19.76,
+     "end": 20.08
+    }
+   ]
+  },
+  {
+   "text": "is a",
+   "start": 20.08,
+   "end": 20.44,
+   "words": [
+    {
+     "w": "is",
+     "c": 1,
+     "start": 20.08,
+     "end": 20.28
+    },
+    {
+     "w": "a",
+     "c": 1,
+     "start": 20.28,
+     "end": 20.44
+    }
+   ]
+  },
+  {
+   "text": "small",
+   "start": 20.44,
+   "end": 20.72,
+   "words": [
+    {
+     "w": "small",
+     "c": 1,
+     "start": 20.44,
+     "end": 20.72
+    }
+   ]
+  },
+  {
+   "text": "joint",
+   "start": 20.72,
+   "end": 21.16,
+   "words": [
+    {
+     "w": "joint",
+     "c": 1,
+     "start": 20.72,
+     "end": 21.16
+    }
+   ]
+  },
+  {
+   "text": "effusion",
+   "start": 21.16,
+   "end": 21.76,
+   "words": [
+    {
+     "w": "effusion",
+     "c": 1,
+     "start": 21.16,
+     "end": 21.76
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 21.76,
+   "end": 22.4,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 21.76,
+     "end": 22.4
+    }
+   ]
+  },
+  {
+   "text": "No",
+   "start": 22.4,
+   "end": 22.76,
+   "words": [
+    {
+     "w": "No",
+     "c": 1,
+     "start": 22.44,
+     "end": 22.76
+    }
+   ]
+  },
+  {
+   "text": "bone",
+   "start": 22.76,
+   "end": 23.04,
+   "words": [
+    {
+     "w": "bone",
+     "c": 1,
+     "start": 22.76,
+     "end": 23.04
+    }
+   ]
+  },
+  {
+   "text": "bruise",
+   "start": 23.04,
+   "end": 23.36,
+   "words": [
+    {
+     "w": "bruise",
+     "c": 1,
+     "start": 23.04,
+     "end": 23.36
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 23.36,
+   "end": 24.08,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 23.4,
+     "end": 24.08
+    }
+   ]
+  },
+  {
+   "text": "The",
+   "start": 24.08,
+   "end": 24.32,
+   "words": [
+    {
+     "w": "The",
+     "c": 1,
+     "start": 24.12,
+     "end": 24.32
+    }
+   ]
+  },
+  {
+   "text": "medial",
+   "start": 24.32,
+   "end": 24.76,
+   "words": [
+    {
+     "w": "medial",
+     "c": 1,
+     "start": 24.32,
+     "end": 24.76
+    }
+   ]
+  },
+  {
+   "text": "collateral",
+   "start": 24.76,
+   "end": 25.36,
+   "words": [
+    {
+     "w": "collateral",
+     "c": 1,
+     "start": 24.76,
+     "end": 25.36
+    }
+   ]
+  },
+  {
+   "text": "ligament",
+   "start": 25.36,
+   "end": 25.8,
+   "words": [
+    {
+     "w": "ligament",
+     "c": 1,
+     "start": 25.36,
+     "end": 25.8
+    }
+   ]
+  },
+  {
+   "text": "shows a",
+   "start": 25.8,
+   "end": 26.24,
+   "words": [
+    {
+     "w": "shows",
+     "c": 1,
+     "start": 25.8,
+     "end": 26.12
+    },
+    {
+     "w": "a",
+     "c": 1,
+     "start": 26.12,
+     "end": 26.24
+    }
+   ]
+  },
+  {
+   "text": "low",
+   "start": 26.24,
+   "end": 26.44,
+   "words": [
+    {
+     "w": "low",
+     "c": 1,
+     "start": 26.24,
+     "end": 26.44
+    }
+   ]
+  },
+  {
+   "text": "grade",
+   "start": 26.44,
+   "end": 26.76,
+   "words": [
+    {
+     "w": "grade",
+     "c": 1,
+     "start": 26.44,
+     "end": 26.76
+    }
+   ]
+  },
+  {
+   "text": "sprain",
+   "start": 26.76,
+   "end": 27.24,
+   "words": [
+    {
+     "w": "sprain",
+     "c": 1,
+     "start": 26.76,
+     "end": 27.24
+    }
+   ]
+  },
+  {
+   "text": "period",
+   "start": 27.24,
+   "end": 27.84,
+   "words": [
+    {
+     "w": "period",
+     "c": 1,
+     "start": 27.24,
+     "end": 27.84
+    }
+   ]
+  },
+  {
+   "text": "Impression.",
+   "start": 27.84,
+   "end": 28.72,
+   "words": [
+    {
+     "w": "Impression.",
+     "c": 1,
+     "start": 27.88,
+     "end": 28.72
+    }
+   ]
+  },
+  {
+   "text": "Low",
+   "start": 28.72,
+   "end": 29.04,
+   "words": [
+    {
+     "w": "Low",
+     "c": 1,
+     "start": 28.76,
+     "end": 29.04
+    }
+   ]
+  },
+  {
+   "text": "grade",
+   "start": 29.04,
+   "end": 29.36,
+   "words": [
+    {
+     "w": "grade",
+     "c": 1,
+     "start": 29.04,
+     "end": 29.36
+    }
+   ]
+  },
+  {
+   "text": "medial",
+   "start": 29.36,
+   "end": 29.84,
+   "words": [
+    {
+     "w": "medial",
+     "c": 1,
+     "start": 29.36,
+     "end": 29.84
+    }
+   ]
+  },
+  {
+   "text": "collateral",
+   "start": 29.84,
+   "end": 30.48,
+   "words": [
+    {
+     "w": "collateral",
+     "c": 1,
+     "start": 29.84,
+     "end": 30.48
+    }
+   ]
+  },
+  {
+   "text": "ligament",
+   "start": 30.48,
+   "end": 30.92,
+   "words": [
+    {
+     "w": "ligament",
+     "c": 1,
+     "start": 30.48,
+     "end": 30.92
+    }
+   ]
+  },
+  {
+   "text": "sprain",
+   "start": 30.92,
+   "end": 31.36,
+   "words": [
+    {
+     "w": "sprain",
+     "c": 1,
+     "start": 30.92,
+     "end": 31.36
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 31.36,
+   "end": 32,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 31.36,
+     "end": 32
+    }
+   ]
+  },
+  {
+   "text": "Small",
+   "start": 32,
+   "end": 32.48,
+   "words": [
+    {
+     "w": "Small",
+     "c": 1,
+     "start": 32.08,
+     "end": 32.48
+    }
+   ]
+  },
+  {
+   "text": "joint",
+   "start": 32.48,
+   "end": 32.92,
+   "words": [
+    {
+     "w": "joint",
+     "c": 1,
+     "start": 32.48,
+     "end": 32.92
+    }
+   ]
+  },
+  {
+   "text": "effusion",
+   "start": 32.92,
+   "end": 33.52,
+   "words": [
+    {
+     "w": "effusion",
+     "c": 1,
+     "start": 32.92,
+     "end": 33.52
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 33.52,
+   "end": 34.2,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 33.52,
+     "end": 34.2
+    }
+   ]
+  },
+  {
+   "text": "No",
+   "start": 34.2,
+   "end": 34.52,
+   "words": [
+    {
+     "w": "No",
+     "c": 1,
+     "start": 34.24,
+     "end": 34.52
+    }
+   ]
+  },
+  {
+   "text": "meniscal",
+   "start": 34.52,
+   "end": 35,
+   "words": [
+    {
+     "w": "meniscal",
+     "c": 1,
+     "start": 34.52,
+     "end": 35
+    }
+   ]
+  },
+  {
+   "text": "or",
+   "start": 35,
+   "end": 35.2,
+   "words": [
+    {
+     "w": "or",
+     "c": 1,
+     "start": 35,
+     "end": 35.2
+    }
+   ]
+  },
+  {
+   "text": "cruciate",
+   "start": 35.2,
+   "end": 35.76,
+   "words": [
+    {
+     "w": "cruciate",
+     "c": 1,
+     "start": 35.2,
+     "end": 35.76
+    }
+   ]
+  },
+  {
+   "text": "ligament tear period.",
+   "start": 35.76,
+   "end": 38,
+   "words": [
+    {
+     "w": "ligament",
+     "c": 1,
+     "start": 35.76,
+     "end": 36.24
+    },
+    {
+     "w": "tear",
+     "c": 1,
+     "start": 36.28,
+     "end": 36.52
+    },
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 36.52,
+     "end": 37.12
+    }
+   ]
+  }
+ ],
+ "seconds": 37.06,
+ "wordBoost": [
+  "hydralazine",
+  "hydroxyzine",
+  "empagliflozin",
+  "fluticasone",
+  "cholecystectomy",
+  "cholelithiasis",
+  "bupivacaine",
+  "cefazolin",
+  "lymphadenopathy",
+  "pneumoperitoneum",
+  "Arjun",
+  "Mehta"
+ ]
+}

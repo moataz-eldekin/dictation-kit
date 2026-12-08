@@ -1,0 +1,63 @@
+{
+  "slug": "08-long-op-note",
+  "title": "Operative note: a long laparoscopic cholecystectomy",
+  "template": "op_note",
+  "patient": {
+    "name": "Helen Park",
+    "dob": "1966-05-28"
+  },
+  "voice": "Flo (English (US))",
+  "trap": "A long op note with ten sections, many numbers (2 g, 12 mm, 15 mmHg, 0.25%, 10 mL, 20 mL) and sides.",
+  "mustInclude": [
+    {
+      "text": "cefazolin 2 g",
+      "section": "description"
+    },
+    {
+      "text": "12 mm port",
+      "section": "description"
+    },
+    {
+      "text": "15 mm",
+      "section": "description"
+    },
+    {
+      "text": "0.25 %",
+      "section": "description"
+    },
+    {
+      "text": "10 ml",
+      "section": "description"
+    },
+    {
+      "text": "20 ml",
+      "section": "ebl"
+    },
+    {
+      "text": "right upper quadrant",
+      "section": "description"
+    },
+    {
+      "text": "no bile leak",
+      "section": "findings"
+    },
+    {
+      "text": "not dilated",
+      "section": "findings"
+    },
+    {
+      "text": "gallbladder to pathology",
+      "section": "specimens"
+    },
+    {
+      "text": "laparoscopic cholecystectomy",
+      "section": "procedure"
+    }
+  ],
+  "mustNotInclude": [
+    "left upper quadrant",
+    "bile leak was"
+  ],
+  "expectNotFiled": false,
+  "expectScratched": []
+}

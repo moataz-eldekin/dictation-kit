@@ -1,0 +1,39 @@
+{
+  "slug": "02-sound-alike-medicines",
+  "title": "Progress note: hydralazine and hydroxyzine in one plan",
+  "template": "progress_note",
+  "patient": {
+    "name": "Daniel Okafor",
+    "dob": "1961-09-30"
+  },
+  "voice": "Daniel",
+  "trap": "Sound-alike medicines: continue hydralazine for blood pressure, start hydroxyzine for itching. Each must keep its own dose and use.",
+  "mustInclude": [
+    {
+      "text": "hydralazine 25 mg three times daily",
+      "section": "plan"
+    },
+    {
+      "text": "hydroxyzine 25 mg at bedtime",
+      "section": "plan"
+    },
+    {
+      "text": "134 / 82",
+      "section": "objective"
+    },
+    {
+      "text": "no rash",
+      "section": "subjective"
+    },
+    {
+      "text": "4 weeks",
+      "section": "plan"
+    }
+  ],
+  "mustNotInclude": [
+    "hydroxyzine 25 mg three times",
+    "hydralazine 25 mg at bedtime"
+  ],
+  "expectNotFiled": false,
+  "expectScratched": []
+}

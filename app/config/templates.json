@@ -1,0 +1,283 @@
+{
+  "_readme": "Dictation templates. Spoken headings move the text to that section. 'say' lists what the clinician can say (longest match wins). 'titles' are spoken template names that are skipped if said at the start. The last section of every template catches text dictated before any heading. Edit freely; restart the app after changes.",
+  "templates": {
+    "radiology": {
+      "label": "Radiology report",
+      "titles": [
+        "radiology report",
+        "radiology dictation"
+      ],
+      "sections": [
+        {
+          "key": "history",
+          "title": "Clinical history",
+          "say": [
+            "clinical history",
+            "history",
+            "indication",
+            "clinical indication"
+          ]
+        },
+        {
+          "key": "technique",
+          "title": "Technique",
+          "say": [
+            "technique"
+          ]
+        },
+        {
+          "key": "comparison",
+          "title": "Comparison",
+          "say": [
+            "comparison",
+            "comparisons"
+          ]
+        },
+        {
+          "key": "findings",
+          "title": "Findings",
+          "say": [
+            "findings"
+          ]
+        },
+        {
+          "key": "impression",
+          "title": "Impression",
+          "say": [
+            "impression",
+            "conclusion"
+          ]
+        },
+        {
+          "key": "other",
+          "title": "Other dictation",
+          "say": [
+            "addendum",
+            "other dictation"
+          ]
+        }
+      ]
+    },
+    "op_note": {
+      "label": "Operative note",
+      "titles": [
+        "operative note",
+        "operative report",
+        "op note",
+        "brief op note"
+      ],
+      "sections": [
+        {
+          "key": "preop",
+          "title": "Preoperative diagnosis",
+          "say": [
+            "preoperative diagnosis",
+            "pre-operative diagnosis",
+            "pre op diagnosis",
+            "preop diagnosis"
+          ]
+        },
+        {
+          "key": "postop",
+          "title": "Postoperative diagnosis",
+          "say": [
+            "postoperative diagnosis",
+            "post-operative diagnosis",
+            "post op diagnosis",
+            "postop diagnosis"
+          ]
+        },
+        {
+          "key": "procedure",
+          "title": "Procedure",
+          "say": [
+            "procedure performed",
+            "procedure",
+            "operation"
+          ]
+        },
+        {
+          "key": "anesthesia",
+          "title": "Anesthesia",
+          "say": [
+            "anesthesia",
+            "anaesthesia"
+          ]
+        },
+        {
+          "key": "findings",
+          "title": "Findings",
+          "say": [
+            "findings",
+            "operative findings"
+          ]
+        },
+        {
+          "key": "description",
+          "title": "Description of procedure",
+          "say": [
+            "description of procedure",
+            "description of the procedure",
+            "procedure in detail",
+            "details of the procedure",
+            "description"
+          ]
+        },
+        {
+          "key": "ebl",
+          "title": "Estimated blood loss",
+          "say": [
+            "estimated blood loss",
+            "blood loss"
+          ]
+        },
+        {
+          "key": "specimens",
+          "title": "Specimens",
+          "say": [
+            "specimens",
+            "specimen"
+          ]
+        },
+        {
+          "key": "complications",
+          "title": "Complications",
+          "say": [
+            "complications"
+          ]
+        },
+        {
+          "key": "disposition",
+          "title": "Disposition",
+          "say": [
+            "disposition"
+          ]
+        },
+        {
+          "key": "other",
+          "title": "Other dictation",
+          "say": [
+            "addendum",
+            "other dictation"
+          ]
+        }
+      ]
+    },
+    "consult_letter": {
+      "label": "Consult letter",
+      "titles": [
+        "consult letter",
+        "consultation letter",
+        "consult note",
+        "letter"
+      ],
+      "sections": [
+        {
+          "key": "reason",
+          "title": "Reason for referral",
+          "say": [
+            "reason for referral",
+            "reason for consultation",
+            "reason for consult"
+          ]
+        },
+        {
+          "key": "history",
+          "title": "History",
+          "say": [
+            "history of present illness",
+            "history"
+          ]
+        },
+        {
+          "key": "medications",
+          "title": "Medications",
+          "say": [
+            "current medications",
+            "medications"
+          ]
+        },
+        {
+          "key": "exam",
+          "title": "Examination",
+          "say": [
+            "physical examination",
+            "examination",
+            "physical exam",
+            "exam"
+          ]
+        },
+        {
+          "key": "assessment",
+          "title": "Assessment",
+          "say": [
+            "assessment",
+            "impression"
+          ]
+        },
+        {
+          "key": "recommendations",
+          "title": "Recommendations",
+          "say": [
+            "recommendations",
+            "plan"
+          ]
+        },
+        {
+          "key": "other",
+          "title": "Other dictation",
+          "say": [
+            "addendum",
+            "other dictation"
+          ]
+        }
+      ]
+    },
+    "progress_note": {
+      "label": "Progress note",
+      "titles": [
+        "progress note",
+        "follow up note",
+        "follow-up note"
+      ],
+      "sections": [
+        {
+          "key": "subjective",
+          "title": "Subjective",
+          "say": [
+            "subjective"
+          ]
+        },
+        {
+          "key": "objective",
+          "title": "Objective",
+          "say": [
+            "objective"
+          ]
+        },
+        {
+          "key": "assessment",
+          "title": "Assessment",
+          "say": [
+            "assessment"
+          ]
+        },
+        {
+          "key": "plan",
+          "title": "Plan",
+          "say": [
+            "plan"
+          ]
+        },
+        {
+          "key": "other",
+          "title": "Other dictation",
+          "say": [
+            "addendum",
+            "other dictation"
+          ]
+        }
+      ]
+    }
+  }
+}

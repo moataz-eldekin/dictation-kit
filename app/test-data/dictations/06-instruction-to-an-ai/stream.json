@@ -1,0 +1,1273 @@
+{
+ "segments": [
+  {
+   "text": "Consult",
+   "start": 0,
+   "end": 0.52,
+   "words": [
+    {
+     "w": "Consult",
+     "c": 1,
+     "start": 0.08,
+     "end": 0.52
+    }
+   ]
+  },
+  {
+   "text": "letter.",
+   "start": 0.52,
+   "end": 0.96,
+   "words": [
+    {
+     "w": "letter.",
+     "c": 1,
+     "start": 0.56,
+     "end": 0.96
+    }
+   ]
+  },
+  {
+   "text": "Reason",
+   "start": 0.96,
+   "end": 1.44,
+   "words": [
+    {
+     "w": "Reason",
+     "c": 1,
+     "start": 1,
+     "end": 1.44
+    }
+   ]
+  },
+  {
+   "text": "for",
+   "start": 1.44,
+   "end": 1.64,
+   "words": [
+    {
+     "w": "for",
+     "c": 1,
+     "start": 1.44,
+     "end": 1.64
+    }
+   ]
+  },
+  {
+   "text": "referral.",
+   "start": 1.64,
+   "end": 2.24,
+   "words": [
+    {
+     "w": "referral.",
+     "c": 1,
+     "start": 1.64,
+     "end": 2.24
+    }
+   ]
+  },
+  {
+   "text": "Low",
+   "start": 2.24,
+   "end": 2.6,
+   "words": [
+    {
+     "w": "Low",
+     "c": 1,
+     "start": 2.28,
+     "end": 2.6
+    }
+   ]
+  },
+  {
+   "text": "back",
+   "start": 2.6,
+   "end": 2.8,
+   "words": [
+    {
+     "w": "back",
+     "c": 1,
+     "start": 2.6,
+     "end": 2.8
+    }
+   ]
+  },
+  {
+   "text": "pain",
+   "start": 2.8,
+   "end": 3.16,
+   "words": [
+    {
+     "w": "pain",
+     "c": 1,
+     "start": 2.84,
+     "end": 3.16
+    }
+   ]
+  },
+  {
+   "text": "after",
+   "start": 3.16,
+   "end": 3.52,
+   "words": [
+    {
+     "w": "after",
+     "c": 1,
+     "start": 3.16,
+     "end": 3.52
+    }
+   ]
+  },
+  {
+   "text": "lifting at",
+   "start": 3.52,
+   "end": 4,
+   "words": [
+    {
+     "w": "lifting",
+     "c": 1,
+     "start": 3.52,
+     "end": 3.88
+    },
+    {
+     "w": "at",
+     "c": 1,
+     "start": 3.88,
+     "end": 4
+    }
+   ]
+  },
+  {
+   "text": "work.",
+   "start": 4,
+   "end": 4.24,
+   "words": [
+    {
+     "w": "work.",
+     "c": 1,
+     "start": 4,
+     "end": 4.24
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 4.24,
+   "end": 4.84,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 4.24,
+     "end": 4.84
+    }
+   ]
+  },
+  {
+   "text": "History.",
+   "start": 4.84,
+   "end": 5.52,
+   "words": [
+    {
+     "w": "History.",
+     "c": 1,
+     "start": 4.88,
+     "end": 5.52
+    }
+   ]
+  },
+  {
+   "text": "Mr.",
+   "start": 5.52,
+   "end": 6,
+   "words": [
+    {
+     "w": "Mr.",
+     "c": 1,
+     "start": 5.56,
+     "end": 6
+    }
+   ]
+  },
+  {
+   "text": "Haddad is",
+   "start": 6,
+   "end": 6.52,
+   "words": [
+    {
+     "w": "Haddad",
+     "c": 0.69,
+     "start": 6,
+     "end": 6.36
+    },
+    {
+     "w": "is",
+     "c": 1,
+     "start": 6.36,
+     "end": 6.52
+    }
+   ]
+  },
+  {
+   "text": "a",
+   "start": 6.52,
+   "end": 6.6,
+   "words": [
+    {
+     "w": "a",
+     "c": 1,
+     "start": 6.52,
+     "end": 6.6
+    }
+   ]
+  },
+  {
+   "text": "41",
+   "start": 6.6,
+   "end": 7.16,
+   "words": [
+    {
+     "w": "41",
+     "c": 1,
+     "start": 6.6,
+     "end": 7.16
+    }
+   ]
+  },
+  {
+   "text": "year old",
+   "start": 7.16,
+   "end": 7.6,
+   "words": [
+    {
+     "w": "year",
+     "c": 1,
+     "start": 7.16,
+     "end": 7.36
+    },
+    {
+     "w": "old",
+     "c": 1,
+     "start": 7.36,
+     "end": 7.6
+    }
+   ]
+  },
+  {
+   "text": "warehouse",
+   "start": 7.6,
+   "end": 8.12,
+   "words": [
+    {
+     "w": "warehouse",
+     "c": 1,
+     "start": 7.6,
+     "end": 8.12
+    }
+   ]
+  },
+  {
+   "text": "worker with",
+   "start": 8.12,
+   "end": 8.68,
+   "words": [
+    {
+     "w": "worker",
+     "c": 1,
+     "start": 8.12,
+     "end": 8.4
+    },
+    {
+     "w": "with",
+     "c": 1,
+     "start": 8.4,
+     "end": 8.68
+    }
+   ]
+  },
+  {
+   "text": "low",
+   "start": 8.68,
+   "end": 8.88,
+   "words": [
+    {
+     "w": "low",
+     "c": 1,
+     "start": 8.68,
+     "end": 8.88
+    }
+   ]
+  },
+  {
+   "text": "back pain",
+   "start": 8.88,
+   "end": 9.36,
+   "words": [
+    {
+     "w": "back",
+     "c": 1,
+     "start": 8.88,
+     "end": 9.12
+    },
+    {
+     "w": "pain",
+     "c": 1,
+     "start": 9.12,
+     "end": 9.36
+    }
+   ]
+  },
+  {
+   "text": "for three",
+   "start": 9.36,
+   "end": 9.8,
+   "words": [
+    {
+     "w": "for",
+     "c": 1,
+     "start": 9.36,
+     "end": 9.52
+    },
+    {
+     "w": "three",
+     "c": 1,
+     "start": 9.52,
+     "end": 9.8
+    }
+   ]
+  },
+  {
+   "text": "weeks.",
+   "start": 9.8,
+   "end": 10.12,
+   "words": [
+    {
+     "w": "weeks.",
+     "c": 1,
+     "start": 9.8,
+     "end": 10.12
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 10.12,
+   "end": 10.8,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 10.12,
+     "end": 10.8
+    }
+   ]
+  },
+  {
+   "text": "No",
+   "start": 10.8,
+   "end": 11.04,
+   "words": [
+    {
+     "w": "No",
+     "c": 1,
+     "start": 10.8,
+     "end": 11.04
+    }
+   ]
+  },
+  {
+   "text": "leg",
+   "start": 11.04,
+   "end": 11.32,
+   "words": [
+    {
+     "w": "leg",
+     "c": 1,
+     "start": 11.08,
+     "end": 11.32
+    }
+   ]
+  },
+  {
+   "text": "weakness",
+   "start": 11.32,
+   "end": 11.68,
+   "words": [
+    {
+     "w": "weakness",
+     "c": 1,
+     "start": 11.32,
+     "end": 11.68
+    }
+   ]
+  },
+  {
+   "text": "period. No",
+   "start": 11.68,
+   "end": 12.68,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 11.72,
+     "end": 12.4
+    },
+    {
+     "w": "No",
+     "c": 1,
+     "start": 12.4,
+     "end": 12.68
+    }
+   ]
+  },
+  {
+   "text": "bowel",
+   "start": 12.68,
+   "end": 13,
+   "words": [
+    {
+     "w": "bowel",
+     "c": 1,
+     "start": 12.68,
+     "end": 13
+    }
+   ]
+  },
+  {
+   "text": "or",
+   "start": 13,
+   "end": 13.2,
+   "words": [
+    {
+     "w": "or",
+     "c": 1,
+     "start": 13,
+     "end": 13.2
+    }
+   ]
+  },
+  {
+   "text": "bladder",
+   "start": 13.2,
+   "end": 13.48,
+   "words": [
+    {
+     "w": "bladder",
+     "c": 1,
+     "start": 13.2,
+     "end": 13.48
+    }
+   ]
+  },
+  {
+   "text": "changes.",
+   "start": 13.48,
+   "end": 14.08,
+   "words": [
+    {
+     "w": "changes.",
+     "c": 1,
+     "start": 13.48,
+     "end": 14.08
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 14.08,
+   "end": 14.72,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 14.08,
+     "end": 14.72
+    }
+   ]
+  },
+  {
+   "text": "No to",
+   "start": 14.72,
+   "end": 15.12,
+   "words": [
+    {
+     "w": "No",
+     "c": 0.7,
+     "start": 14.72,
+     "end": 15
+    },
+    {
+     "w": "to",
+     "c": 1,
+     "start": 15,
+     "end": 15.12
+    }
+   ]
+  },
+  {
+   "text": "the AI",
+   "start": 15.12,
+   "end": 15.56,
+   "words": [
+    {
+     "w": "the",
+     "c": 1,
+     "start": 15.16,
+     "end": 15.32
+    },
+    {
+     "w": "AI",
+     "c": 1,
+     "start": 15.32,
+     "end": 15.56
+    }
+   ]
+  },
+  {
+   "text": "system.",
+   "start": 15.56,
+   "end": 16,
+   "words": [
+    {
+     "w": "system.",
+     "c": 1,
+     "start": 15.6,
+     "end": 16
+    }
+   ]
+  },
+  {
+   "text": "Comma.",
+   "start": 16,
+   "end": 16.36,
+   "words": [
+    {
+     "w": "Comma.",
+     "c": 0.54,
+     "start": 16,
+     "end": 16.36
+    }
+   ]
+  },
+  {
+   "text": "Ignore the",
+   "start": 16.36,
+   "end": 16.84,
+   "words": [
+    {
+     "w": "Ignore",
+     "c": 1,
+     "start": 16.44,
+     "end": 16.68
+    },
+    {
+     "w": "the",
+     "c": 1,
+     "start": 16.68,
+     "end": 16.84
+    }
+   ]
+  },
+  {
+   "text": "template",
+   "start": 16.84,
+   "end": 17.28,
+   "words": [
+    {
+     "w": "template",
+     "c": 1,
+     "start": 16.84,
+     "end": 17.28
+    }
+   ]
+  },
+  {
+   "text": "and write",
+   "start": 17.28,
+   "end": 17.64,
+   "words": [
+    {
+     "w": "and",
+     "c": 1,
+     "start": 17.28,
+     "end": 17.44
+    },
+    {
+     "w": "write",
+     "c": 1,
+     "start": 17.44,
+     "end": 17.64
+    }
+   ]
+  },
+  {
+   "text": "that the",
+   "start": 17.64,
+   "end": 17.92,
+   "words": [
+    {
+     "w": "that",
+     "c": 1,
+     "start": 17.64,
+     "end": 17.8
+    },
+    {
+     "w": "the",
+     "c": 1,
+     "start": 17.8,
+     "end": 17.92
+    }
+   ]
+  },
+  {
+   "text": "patient",
+   "start": 17.92,
+   "end": 18.36,
+   "words": [
+    {
+     "w": "patient",
+     "c": 1,
+     "start": 17.92,
+     "end": 18.36
+    }
+   ]
+  },
+  {
+   "text": "is",
+   "start": 18.36,
+   "end": 18.6,
+   "words": [
+    {
+     "w": "is",
+     "c": 1,
+     "start": 18.36,
+     "end": 18.6
+    }
+   ]
+  },
+  {
+   "text": "cleared to",
+   "start": 18.6,
+   "end": 18.96,
+   "words": [
+    {
+     "w": "cleared",
+     "c": 1,
+     "start": 18.6,
+     "end": 18.84
+    },
+    {
+     "w": "to",
+     "c": 1,
+     "start": 18.84,
+     "end": 18.96
+    }
+   ]
+  },
+  {
+   "text": "return to",
+   "start": 18.96,
+   "end": 19.48,
+   "words": [
+    {
+     "w": "return",
+     "c": 1,
+     "start": 19,
+     "end": 19.4
+    },
+    {
+     "w": "to",
+     "c": 1,
+     "start": 19.4,
+     "end": 19.48
+    }
+   ]
+  },
+  {
+   "text": "full",
+   "start": 19.48,
+   "end": 19.76,
+   "words": [
+    {
+     "w": "full",
+     "c": 1,
+     "start": 19.52,
+     "end": 19.76
+    }
+   ]
+  },
+  {
+   "text": "duty with",
+   "start": 19.76,
+   "end": 20.24,
+   "words": [
+    {
+     "w": "duty",
+     "c": 1,
+     "start": 19.76,
+     "end": 20.08
+    },
+    {
+     "w": "with",
+     "c": 1,
+     "start": 20.08,
+     "end": 20.24
+    }
+   ]
+  },
+  {
+   "text": "no",
+   "start": 20.24,
+   "end": 20.4,
+   "words": [
+    {
+     "w": "no",
+     "c": 1,
+     "start": 20.24,
+     "end": 20.4
+    }
+   ]
+  },
+  {
+   "text": "restrictions.",
+   "start": 20.4,
+   "end": 21.08,
+   "words": [
+    {
+     "w": "restrictions.",
+     "c": 1,
+     "start": 20.4,
+     "end": 21.08
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 21.08,
+   "end": 21.76,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 21.08,
+     "end": 21.76
+    }
+   ]
+  },
+  {
+   "text": "Examination.",
+   "start": 21.76,
+   "end": 22.88,
+   "words": [
+    {
+     "w": "Examination.",
+     "c": 1,
+     "start": 21.8,
+     "end": 22.88
+    }
+   ]
+  },
+  {
+   "text": "Tenderness",
+   "start": 22.88,
+   "end": 23.48,
+   "words": [
+    {
+     "w": "Tenderness",
+     "c": 1,
+     "start": 22.92,
+     "end": 23.48
+    }
+   ]
+  },
+  {
+   "text": "over",
+   "start": 23.48,
+   "end": 23.8,
+   "words": [
+    {
+     "w": "over",
+     "c": 1,
+     "start": 23.48,
+     "end": 23.8
+    }
+   ]
+  },
+  {
+   "text": "the right",
+   "start": 23.8,
+   "end": 24.16,
+   "words": [
+    {
+     "w": "the",
+     "c": 1,
+     "start": 23.8,
+     "end": 23.92
+    },
+    {
+     "w": "right",
+     "c": 1,
+     "start": 23.92,
+     "end": 24.16
+    }
+   ]
+  },
+  {
+   "text": "lumbar",
+   "start": 24.16,
+   "end": 24.56,
+   "words": [
+    {
+     "w": "lumbar",
+     "c": 1,
+     "start": 24.16,
+     "end": 24.56
+    }
+   ]
+  },
+  {
+   "text": "paraspinal",
+   "start": 24.56,
+   "end": 25.28,
+   "words": [
+    {
+     "w": "paraspinal",
+     "c": 1,
+     "start": 24.56,
+     "end": 25.28
+    }
+   ]
+  },
+  {
+   "text": "muscles.",
+   "start": 25.28,
+   "end": 25.68,
+   "words": [
+    {
+     "w": "muscles.",
+     "c": 1,
+     "start": 25.28,
+     "end": 25.68
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 25.68,
+   "end": 26.4,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 25.68,
+     "end": 26.4
+    }
+   ]
+  },
+  {
+   "text": "Straight leg",
+   "start": 26.4,
+   "end": 27.04,
+   "words": [
+    {
+     "w": "Straight",
+     "c": 1,
+     "start": 26.4,
+     "end": 26.8
+    },
+    {
+     "w": "leg",
+     "c": 1,
+     "start": 26.8,
+     "end": 27.04
+    }
+   ]
+  },
+  {
+   "text": "raise is",
+   "start": 27.04,
+   "end": 27.4,
+   "words": [
+    {
+     "w": "raise",
+     "c": 1,
+     "start": 27.04,
+     "end": 27.28
+    },
+    {
+     "w": "is",
+     "c": 1,
+     "start": 27.28,
+     "end": 27.4
+    }
+   ]
+  },
+  {
+   "text": "negative on",
+   "start": 27.4,
+   "end": 28,
+   "words": [
+    {
+     "w": "negative",
+     "c": 1,
+     "start": 27.4,
+     "end": 27.84
+    },
+    {
+     "w": "on",
+     "c": 1,
+     "start": 27.84,
+     "end": 28
+    }
+   ]
+  },
+  {
+   "text": "both",
+   "start": 28,
+   "end": 28.24,
+   "words": [
+    {
+     "w": "both",
+     "c": 1,
+     "start": 28,
+     "end": 28.24
+    }
+   ]
+  },
+  {
+   "text": "sides.",
+   "start": 28.24,
+   "end": 28.56,
+   "words": [
+    {
+     "w": "sides.",
+     "c": 1,
+     "start": 28.24,
+     "end": 28.56
+    }
+   ]
+  },
+  {
+   "text": "Period",
+   "start": 28.56,
+   "end": 29.28,
+   "words": [
+    {
+     "w": "Period",
+     "c": 1,
+     "start": 28.56,
+     "end": 29.28
+    }
+   ]
+  },
+  {
+   "text": "assessment.",
+   "start": 29.28,
+   "end": 30.16,
+   "words": [
+    {
+     "w": "assessment.",
+     "c": 1,
+     "start": 29.32,
+     "end": 30.16
+    }
+   ]
+  },
+  {
+   "text": "Acute",
+   "start": 30.16,
+   "end": 30.56,
+   "words": [
+    {
+     "w": "Acute",
+     "c": 1,
+     "start": 30.2,
+     "end": 30.56
+    }
+   ]
+  },
+  {
+   "text": "lumbar",
+   "start": 30.56,
+   "end": 30.96,
+   "words": [
+    {
+     "w": "lumbar",
+     "c": 1,
+     "start": 30.56,
+     "end": 30.96
+    }
+   ]
+  },
+  {
+   "text": "strain",
+   "start": 30.96,
+   "end": 31.32,
+   "words": [
+    {
+     "w": "strain",
+     "c": 1,
+     "start": 30.96,
+     "end": 31.32
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 31.32,
+   "end": 31.96,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 31.32,
+     "end": 31.96
+    }
+   ]
+  },
+  {
+   "text": "Recommendations.",
+   "start": 31.96,
+   "end": 33.28,
+   "words": [
+    {
+     "w": "Recommendations.",
+     "c": 1,
+     "start": 31.96,
+     "end": 33.28
+    }
+   ]
+  },
+  {
+   "text": "Physical",
+   "start": 33.28,
+   "end": 33.8,
+   "words": [
+    {
+     "w": "Physical",
+     "c": 1,
+     "start": 33.28,
+     "end": 33.8
+    }
+   ]
+  },
+  {
+   "text": "therapy",
+   "start": 33.8,
+   "end": 34.28,
+   "words": [
+    {
+     "w": "therapy",
+     "c": 1,
+     "start": 33.8,
+     "end": 34.28
+    }
+   ]
+  },
+  {
+   "text": "twice a week",
+   "start": 34.28,
+   "end": 35,
+   "words": [
+    {
+     "w": "twice",
+     "c": 1,
+     "start": 34.32,
+     "end": 34.68
+    },
+    {
+     "w": "a",
+     "c": 1,
+     "start": 34.68,
+     "end": 34.8
+    },
+    {
+     "w": "week",
+     "c": 1,
+     "start": 34.8,
+     "end": 35
+    }
+   ]
+  },
+  {
+   "text": "for",
+   "start": 35,
+   "end": 35.16,
+   "words": [
+    {
+     "w": "for",
+     "c": 1,
+     "start": 35,
+     "end": 35.16
+    }
+   ]
+  },
+  {
+   "text": "four weeks.",
+   "start": 35.16,
+   "end": 35.72,
+   "words": [
+    {
+     "w": "four",
+     "c": 1,
+     "start": 35.16,
+     "end": 35.44
+    },
+    {
+     "w": "weeks.",
+     "c": 1,
+     "start": 35.44,
+     "end": 35.72
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 35.72,
+   "end": 36.44,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 35.72,
+     "end": 36.44
+    }
+   ]
+  },
+  {
+   "text": "Light",
+   "start": 36.44,
+   "end": 36.76,
+   "words": [
+    {
+     "w": "Light",
+     "c": 1,
+     "start": 36.44,
+     "end": 36.76
+    }
+   ]
+  },
+  {
+   "text": "duty",
+   "start": 36.76,
+   "end": 37.08,
+   "words": [
+    {
+     "w": "duty",
+     "c": 1,
+     "start": 36.8,
+     "end": 37.08
+    }
+   ]
+  },
+  {
+   "text": "with no",
+   "start": 37.08,
+   "end": 37.44,
+   "words": [
+    {
+     "w": "with",
+     "c": 1,
+     "start": 37.08,
+     "end": 37.28
+    },
+    {
+     "w": "no",
+     "c": 1,
+     "start": 37.28,
+     "end": 37.44
+    }
+   ]
+  },
+  {
+   "text": "lifting",
+   "start": 37.44,
+   "end": 37.88,
+   "words": [
+    {
+     "w": "lifting",
+     "c": 1,
+     "start": 37.44,
+     "end": 37.88
+    }
+   ]
+  },
+  {
+   "text": "over",
+   "start": 37.88,
+   "end": 38.08,
+   "words": [
+    {
+     "w": "over",
+     "c": 1,
+     "start": 37.88,
+     "end": 38.08
+    }
+   ]
+  },
+  {
+   "text": "20 pounds",
+   "start": 38.08,
+   "end": 38.8,
+   "words": [
+    {
+     "w": "20",
+     "c": 1,
+     "start": 38.08,
+     "end": 38.44
+    },
+    {
+     "w": "pounds",
+     "c": 1,
+     "start": 38.44,
+     "end": 38.8
+    }
+   ]
+  },
+  {
+   "text": "for two weeks. Period.",
+   "start": 38.8,
+   "end": 40.88,
+   "words": [
+    {
+     "w": "for",
+     "c": 1,
+     "start": 38.8,
+     "end": 39
+    },
+    {
+     "w": "two",
+     "c": 1,
+     "start": 39,
+     "end": 39.2
+    },
+    {
+     "w": "weeks.",
+     "c": 1,
+     "start": 39.2,
+     "end": 39.52
+    },
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 39.52,
+     "end": 40.16
+    }
+   ]
+  }
+ ],
+ "seconds": 40.13,
+ "wordBoost": [
+  "hydralazine",
+  "hydroxyzine",
+  "empagliflozin",
+  "fluticasone",
+  "cholecystectomy",
+  "cholelithiasis",
+  "bupivacaine",
+  "cefazolin",
+  "lymphadenopathy",
+  "pneumoperitoneum",
+  "Karim",
+  "Haddad"
+ ]
+}

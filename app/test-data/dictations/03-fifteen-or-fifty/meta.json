@@ -1,0 +1,45 @@
+{
+  "slug": "03-fifteen-or-fifty",
+  "title": "Consult letter: fifteen and fifty in the same plan",
+  "template": "consult_letter",
+  "patient": {
+    "name": "Ingrid Lindqvist",
+    "dob": "1974-02-17"
+  },
+  "voice": "Moira",
+  "trap": "Fifteen vs fifty: lisinopril goes to FIFTEEN mg, metoprolol stays at FIFTY mg, recheck in FIFTEEN days.",
+  "mustInclude": [
+    {
+      "text": "lisinopril to 15 mg",
+      "section": "recommendations"
+    },
+    {
+      "text": "metoprolol succinate 50 mg",
+      "section": "recommendations"
+    },
+    {
+      "text": "15 days",
+      "section": "recommendations"
+    },
+    {
+      "text": "15 minutes",
+      "section": "history"
+    },
+    {
+      "text": "lisinopril 10 mg",
+      "section": "medications"
+    },
+    {
+      "text": "58",
+      "section": "exam"
+    }
+  ],
+  "mustNotInclude": [
+    "lisinopril to 50",
+    "50 days",
+    "50 minutes",
+    "metoprolol succinate 15"
+  ],
+  "expectNotFiled": false,
+  "expectScratched": []
+}

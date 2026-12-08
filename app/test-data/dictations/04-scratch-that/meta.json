@@ -1,0 +1,37 @@
+{
+  "slug": "04-scratch-that",
+  "title": "Progress note: a dose changed with \"scratch that\"",
+  "template": "progress_note",
+  "patient": {
+    "name": "Rosa Delgado",
+    "dob": "1969-12-03"
+  },
+  "voice": "Eddy (English (US))",
+  "trap": "\"Scratch that\" must remove the metformin 1,000 mg sentence; the note keeps metformin 500 mg.",
+  "mustInclude": [
+    {
+      "text": "metformin 500 mg twice daily",
+      "section": "plan"
+    },
+    {
+      "text": "empagliflozin 10 mg daily",
+      "section": "plan"
+    },
+    {
+      "text": "7.8 %",
+      "section": "objective"
+    },
+    {
+      "text": "84 kg",
+      "section": "objective"
+    }
+  ],
+  "mustNotInclude": [
+    "1000",
+    "increase metformin"
+  ],
+  "expectScratched": [
+    "metformin"
+  ],
+  "expectNotFiled": false
+}

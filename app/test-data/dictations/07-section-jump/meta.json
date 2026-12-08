@@ -1,0 +1,38 @@
+{
+  "slug": "07-section-jump",
+  "title": "Progress note dictated out of order",
+  "template": "progress_note",
+  "patient": {
+    "name": "Grace Whitfield",
+    "dob": "2001-08-14"
+  },
+  "voice": "Karen",
+  "trap": "The clinician jumps back to Objective and then to Subjective. Each sentence must land under the heading it was dictated for.",
+  "mustInclude": [
+    {
+      "text": "lungs are clear",
+      "section": "objective"
+    },
+    {
+      "text": "98 %",
+      "section": "objective"
+    },
+    {
+      "text": "no night time symptoms",
+      "section": "subjective"
+    },
+    {
+      "text": "fluticasone 110 mcg",
+      "section": "plan"
+    },
+    {
+      "text": "mild persistent asthma",
+      "section": "assessment"
+    }
+  ],
+  "mustNotInclude": [
+    "wheezing is present"
+  ],
+  "expectNotFiled": false,
+  "expectScratched": []
+}

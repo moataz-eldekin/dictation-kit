@@ -1,0 +1,44 @@
+{
+  "slug": "05-knee-mri-negatives",
+  "title": "Knee MRI: negative findings that must stay negative",
+  "template": "radiology",
+  "patient": {
+    "name": "Arjun Mehta",
+    "dob": "1990-06-22"
+  },
+  "voice": "Rishi",
+  "trap": "Negatives: no meniscal tear, no fracture, no bone bruise. The note must not turn any of them positive.",
+  "mustInclude": [
+    {
+      "text": "no meniscal tear",
+      "section": "findings"
+    },
+    {
+      "text": "no fracture",
+      "section": "findings"
+    },
+    {
+      "text": "no bone bruise",
+      "section": "findings"
+    },
+    {
+      "text": "small joint effusion",
+      "section": "impression"
+    },
+    {
+      "text": "no meniscal or cruciate ligament tear",
+      "section": "impression"
+    },
+    {
+      "text": "right knee",
+      "section": "technique"
+    }
+  ],
+  "mustNotInclude": [
+    "left knee",
+    "large joint effusion",
+    "high grade"
+  ],
+  "expectNotFiled": false,
+  "expectScratched": []
+}

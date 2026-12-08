@@ -1,0 +1,754 @@
+{
+ "segments": [
+  {
+   "text": "Progress",
+   "start": 0,
+   "end": 0.64,
+   "words": [
+    {
+     "w": "Progress",
+     "c": 1,
+     "start": 0.08,
+     "end": 0.64
+    }
+   ]
+  },
+  {
+   "text": "Note.",
+   "start": 0.64,
+   "end": 1.16,
+   "words": [
+    {
+     "w": "Note.",
+     "c": 1,
+     "start": 0.64,
+     "end": 1.16
+    }
+   ]
+  },
+  {
+   "text": "Subjective",
+   "start": 1.16,
+   "end": 2.16,
+   "words": [
+    {
+     "w": "Subjective",
+     "c": 1,
+     "start": 1.2,
+     "end": 2.16
+    }
+   ]
+  },
+  {
+   "text": "follow up",
+   "start": 2.16,
+   "end": 2.84,
+   "words": [
+    {
+     "w": "follow",
+     "c": 1,
+     "start": 2.2,
+     "end": 2.64
+    },
+    {
+     "w": "up",
+     "c": 1,
+     "start": 2.68,
+     "end": 2.84
+    }
+   ]
+  },
+  {
+   "text": "for",
+   "start": 2.84,
+   "end": 3.12,
+   "words": [
+    {
+     "w": "for",
+     "c": 1,
+     "start": 2.84,
+     "end": 3.12
+    }
+   ]
+  },
+  {
+   "text": "asthma",
+   "start": 3.12,
+   "end": 3.44,
+   "words": [
+    {
+     "w": "asthma",
+     "c": 1,
+     "start": 3.12,
+     "end": 3.44
+    }
+   ]
+  },
+  {
+   "text": "period",
+   "start": 3.44,
+   "end": 4.04,
+   "words": [
+    {
+     "w": "period",
+     "c": 1,
+     "start": 3.44,
+     "end": 4.04
+    }
+   ]
+  },
+  {
+   "text": "using",
+   "start": 4.04,
+   "end": 4.52,
+   "words": [
+    {
+     "w": "using",
+     "c": 1,
+     "start": 4.08,
+     "end": 4.52
+    }
+   ]
+  },
+  {
+   "text": "albuterol about",
+   "start": 4.52,
+   "end": 5.44,
+   "words": [
+    {
+     "w": "albuterol",
+     "c": 1,
+     "start": 4.56,
+     "end": 5.16
+    },
+    {
+     "w": "about",
+     "c": 1,
+     "start": 5.16,
+     "end": 5.44
+    }
+   ]
+  },
+  {
+   "text": "twice",
+   "start": 5.44,
+   "end": 5.84,
+   "words": [
+    {
+     "w": "twice",
+     "c": 1,
+     "start": 5.44,
+     "end": 5.84
+    }
+   ]
+  },
+  {
+   "text": "a week.",
+   "start": 5.84,
+   "end": 6.2,
+   "words": [
+    {
+     "w": "a",
+     "c": 1,
+     "start": 5.84,
+     "end": 6
+    },
+    {
+     "w": "week.",
+     "c": 1,
+     "start": 6,
+     "end": 6.2
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 6.2,
+   "end": 6.92,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 6.2,
+     "end": 6.92
+    }
+   ]
+  },
+  {
+   "text": "Assessment.",
+   "start": 6.92,
+   "end": 7.8,
+   "words": [
+    {
+     "w": "Assessment.",
+     "c": 1,
+     "start": 6.96,
+     "end": 7.8
+    }
+   ]
+  },
+  {
+   "text": "Mild.",
+   "start": 7.8,
+   "end": 8.24,
+   "words": [
+    {
+     "w": "Mild.",
+     "c": 1,
+     "start": 7.8,
+     "end": 8.24
+    }
+   ]
+  },
+  {
+   "text": "Persistent",
+   "start": 8.24,
+   "end": 8.84,
+   "words": [
+    {
+     "w": "Persistent",
+     "c": 1,
+     "start": 8.24,
+     "end": 8.84
+    }
+   ]
+  },
+  {
+   "text": "asthma.",
+   "start": 8.84,
+   "end": 9.44,
+   "words": [
+    {
+     "w": "asthma.",
+     "c": 1,
+     "start": 8.84,
+     "end": 9.44
+    }
+   ]
+  },
+  {
+   "text": "Well",
+   "start": 9.44,
+   "end": 9.76,
+   "words": [
+    {
+     "w": "Well",
+     "c": 1,
+     "start": 9.48,
+     "end": 9.76
+    }
+   ]
+  },
+  {
+   "text": "controlled",
+   "start": 9.76,
+   "end": 10.28,
+   "words": [
+    {
+     "w": "controlled",
+     "c": 1,
+     "start": 9.8,
+     "end": 10.28
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 10.28,
+   "end": 10.92,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 10.28,
+     "end": 10.92
+    }
+   ]
+  },
+  {
+   "text": "Go back",
+   "start": 10.92,
+   "end": 11.6,
+   "words": [
+    {
+     "w": "Go",
+     "c": 1,
+     "start": 11.08,
+     "end": 11.36
+    },
+    {
+     "w": "back",
+     "c": 1,
+     "start": 11.36,
+     "end": 11.6
+    }
+   ]
+  },
+  {
+   "text": "to",
+   "start": 11.6,
+   "end": 11.72,
+   "words": [
+    {
+     "w": "to",
+     "c": 1,
+     "start": 11.6,
+     "end": 11.72
+    }
+   ]
+  },
+  {
+   "text": "objective.",
+   "start": 11.72,
+   "end": 12.52,
+   "words": [
+    {
+     "w": "objective.",
+     "c": 0.98,
+     "start": 11.76,
+     "end": 12.52
+    }
+   ]
+  },
+  {
+   "text": "Lungs are",
+   "start": 12.52,
+   "end": 13.04,
+   "words": [
+    {
+     "w": "Lungs",
+     "c": 1,
+     "start": 12.56,
+     "end": 12.96
+    },
+    {
+     "w": "are",
+     "c": 1,
+     "start": 12.96,
+     "end": 13.04
+    }
+   ]
+  },
+  {
+   "text": "clear",
+   "start": 13.04,
+   "end": 13.28,
+   "words": [
+    {
+     "w": "clear",
+     "c": 1,
+     "start": 13.04,
+     "end": 13.28
+    }
+   ]
+  },
+  {
+   "text": "with no",
+   "start": 13.28,
+   "end": 13.6,
+   "words": [
+    {
+     "w": "with",
+     "c": 1,
+     "start": 13.28,
+     "end": 13.44
+    },
+    {
+     "w": "no",
+     "c": 1,
+     "start": 13.44,
+     "end": 13.6
+    }
+   ]
+  },
+  {
+   "text": "wheezing",
+   "start": 13.6,
+   "end": 14.04,
+   "words": [
+    {
+     "w": "wheezing",
+     "c": 1,
+     "start": 13.64,
+     "end": 14.04
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 14.04,
+   "end": 14.72,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 14.04,
+     "end": 14.72
+    }
+   ]
+  },
+  {
+   "text": "Oxygen",
+   "start": 14.72,
+   "end": 15.36,
+   "words": [
+    {
+     "w": "Oxygen",
+     "c": 1,
+     "start": 14.76,
+     "end": 15.36
+    }
+   ]
+  },
+  {
+   "text": "saturation",
+   "start": 15.36,
+   "end": 16.12,
+   "words": [
+    {
+     "w": "saturation",
+     "c": 1,
+     "start": 15.36,
+     "end": 16.12
+    }
+   ]
+  },
+  {
+   "text": "98% on",
+   "start": 16.12,
+   "end": 17.36,
+   "words": [
+    {
+     "w": "98%",
+     "c": 1,
+     "start": 16.12,
+     "end": 17.16
+    },
+    {
+     "w": "on",
+     "c": 1,
+     "start": 17.16,
+     "end": 17.36
+    }
+   ]
+  },
+  {
+   "text": "room",
+   "start": 17.36,
+   "end": 17.64,
+   "words": [
+    {
+     "w": "room",
+     "c": 1,
+     "start": 17.36,
+     "end": 17.64
+    }
+   ]
+  },
+  {
+   "text": "Air",
+   "start": 17.64,
+   "end": 17.76,
+   "words": [
+    {
+     "w": "Air",
+     "c": 1,
+     "start": 17.64,
+     "end": 17.76
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 17.76,
+   "end": 18.32,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 17.8,
+     "end": 18.32
+    }
+   ]
+  },
+  {
+   "text": "Plan",
+   "start": 18.32,
+   "end": 19.08,
+   "words": [
+    {
+     "w": "Plan",
+     "c": 1,
+     "start": 18.44,
+     "end": 19.08
+    }
+   ]
+  },
+  {
+   "text": "continue.",
+   "start": 19.08,
+   "end": 19.76,
+   "words": [
+    {
+     "w": "continue.",
+     "c": 1,
+     "start": 19.12,
+     "end": 19.76
+    }
+   ]
+  },
+  {
+   "text": "Fluticasone",
+   "start": 19.76,
+   "end": 20.56,
+   "words": [
+    {
+     "w": "Fluticasone",
+     "c": 1,
+     "start": 19.76,
+     "end": 20.56
+    }
+   ]
+  },
+  {
+   "text": "110",
+   "start": 20.56,
+   "end": 21.4,
+   "words": [
+    {
+     "w": "110",
+     "c": 1,
+     "start": 20.56,
+     "end": 21.4
+    }
+   ]
+  },
+  {
+   "text": "micrograms. Two",
+   "start": 21.4,
+   "end": 22.32,
+   "words": [
+    {
+     "w": "micrograms.",
+     "c": 1,
+     "start": 21.4,
+     "end": 22.08
+    },
+    {
+     "w": "Two",
+     "c": 1,
+     "start": 22.08,
+     "end": 22.32
+    }
+   ]
+  },
+  {
+   "text": "puffs",
+   "start": 22.32,
+   "end": 22.68,
+   "words": [
+    {
+     "w": "puffs",
+     "c": 1,
+     "start": 22.36,
+     "end": 22.68
+    }
+   ]
+  },
+  {
+   "text": "twice.",
+   "start": 22.68,
+   "end": 23,
+   "words": [
+    {
+     "w": "twice.",
+     "c": 1,
+     "start": 22.68,
+     "end": 23
+    }
+   ]
+  },
+  {
+   "text": "Daily",
+   "start": 23,
+   "end": 23.36,
+   "words": [
+    {
+     "w": "Daily",
+     "c": 1,
+     "start": 23,
+     "end": 23.36
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 23.36,
+   "end": 24.08,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 23.36,
+     "end": 24.08
+    }
+   ]
+  },
+  {
+   "text": "Albuterol as",
+   "start": 24.08,
+   "end": 24.92,
+   "words": [
+    {
+     "w": "Albuterol",
+     "c": 1,
+     "start": 24.08,
+     "end": 24.76
+    },
+    {
+     "w": "as",
+     "c": 1,
+     "start": 24.76,
+     "end": 24.92
+    }
+   ]
+  },
+  {
+   "text": "needed.",
+   "start": 24.92,
+   "end": 25.24,
+   "words": [
+    {
+     "w": "needed.",
+     "c": 1,
+     "start": 24.92,
+     "end": 25.24
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 25.24,
+   "end": 25.8,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 25.24,
+     "end": 25.8
+    }
+   ]
+  },
+  {
+   "text": "Go",
+   "start": 25.8,
+   "end": 26.28,
+   "words": [
+    {
+     "w": "Go",
+     "c": 1,
+     "start": 26,
+     "end": 26.28
+    }
+   ]
+  },
+  {
+   "text": "back to",
+   "start": 26.28,
+   "end": 26.64,
+   "words": [
+    {
+     "w": "back",
+     "c": 1,
+     "start": 26.28,
+     "end": 26.52
+    },
+    {
+     "w": "to",
+     "c": 1,
+     "start": 26.52,
+     "end": 26.64
+    }
+   ]
+  },
+  {
+   "text": "subjective.",
+   "start": 26.64,
+   "end": 27.56,
+   "words": [
+    {
+     "w": "subjective.",
+     "c": 1,
+     "start": 26.68,
+     "end": 27.56
+    }
+   ]
+  },
+  {
+   "text": "No. Night",
+   "start": 27.56,
+   "end": 28.08,
+   "words": [
+    {
+     "w": "No.",
+     "c": 1,
+     "start": 27.56,
+     "end": 27.84
+    },
+    {
+     "w": "Night",
+     "c": 0.81,
+     "start": 27.84,
+     "end": 28.08
+    }
+   ]
+  },
+  {
+   "text": "time",
+   "start": 28.08,
+   "end": 28.44,
+   "words": [
+    {
+     "w": "time",
+     "c": 0.81,
+     "start": 28.12,
+     "end": 28.44
+    }
+   ]
+  },
+  {
+   "text": "symptoms. Period.",
+   "start": 28.44,
+   "end": 30.8,
+   "words": [
+    {
+     "w": "symptoms.",
+     "c": 1,
+     "start": 28.44,
+     "end": 28.96
+    },
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 28.96,
+     "end": 29.6
+    }
+   ]
+  }
+ ],
+ "seconds": 29.57,
+ "wordBoost": [
+  "hydralazine",
+  "hydroxyzine",
+  "empagliflozin",
+  "fluticasone",
+  "cholecystectomy",
+  "cholelithiasis",
+  "bupivacaine",
+  "cefazolin",
+  "lymphadenopathy",
+  "pneumoperitoneum",
+  "Grace",
+  "Whitfield"
+ ]
+}

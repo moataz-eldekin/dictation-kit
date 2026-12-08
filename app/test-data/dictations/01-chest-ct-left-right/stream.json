@@ -1,0 +1,1064 @@
+{
+ "segments": [
+  {
+   "text": "Radiology",
+   "start": 0,
+   "end": 0.8,
+   "words": [
+    {
+     "w": "Radiology",
+     "c": 1,
+     "start": 0.04,
+     "end": 0.8
+    }
+   ]
+  },
+  {
+   "text": "report.",
+   "start": 0.8,
+   "end": 1.4,
+   "words": [
+    {
+     "w": "report.",
+     "c": 1,
+     "start": 0.8,
+     "end": 1.4
+    }
+   ]
+  },
+  {
+   "text": "Clinical",
+   "start": 1.4,
+   "end": 2,
+   "words": [
+    {
+     "w": "Clinical",
+     "c": 1,
+     "start": 1.44,
+     "end": 2
+    }
+   ]
+  },
+  {
+   "text": "history",
+   "start": 2,
+   "end": 2.44,
+   "words": [
+    {
+     "w": "history",
+     "c": 1,
+     "start": 2.04,
+     "end": 2.44
+    }
+   ]
+  },
+  {
+   "text": "colon",
+   "start": 2.44,
+   "end": 3.08,
+   "words": [
+    {
+     "w": "colon",
+     "c": 0.79,
+     "start": 2.44,
+     "end": 3.08
+    }
+   ]
+  },
+  {
+   "text": "cough for",
+   "start": 3.08,
+   "end": 3.64,
+   "words": [
+    {
+     "w": "cough",
+     "c": 1,
+     "start": 3.08,
+     "end": 3.4
+    },
+    {
+     "w": "for",
+     "c": 1,
+     "start": 3.4,
+     "end": 3.64
+    }
+   ]
+  },
+  {
+   "text": "six",
+   "start": 3.64,
+   "end": 3.96,
+   "words": [
+    {
+     "w": "six",
+     "c": 1,
+     "start": 3.64,
+     "end": 3.96
+    }
+   ]
+  },
+  {
+   "text": "weeks.",
+   "start": 3.96,
+   "end": 4.48,
+   "words": [
+    {
+     "w": "weeks.",
+     "c": 1,
+     "start": 3.96,
+     "end": 4.48
+    }
+   ]
+  },
+  {
+   "text": "Former",
+   "start": 4.48,
+   "end": 5.08,
+   "words": [
+    {
+     "w": "Former",
+     "c": 1,
+     "start": 4.6,
+     "end": 5.08
+    }
+   ]
+  },
+  {
+   "text": "smoker",
+   "start": 5.08,
+   "end": 5.56,
+   "words": [
+    {
+     "w": "smoker",
+     "c": 1,
+     "start": 5.08,
+     "end": 5.56
+    }
+   ]
+  },
+  {
+   "text": "period",
+   "start": 5.56,
+   "end": 6.16,
+   "words": [
+    {
+     "w": "period",
+     "c": 1,
+     "start": 5.56,
+     "end": 6.16
+    }
+   ]
+  },
+  {
+   "text": "new",
+   "start": 6.16,
+   "end": 6.52,
+   "words": [
+    {
+     "w": "new",
+     "c": 1,
+     "start": 6.2,
+     "end": 6.52
+    }
+   ]
+  },
+  {
+   "text": "paragraph",
+   "start": 6.52,
+   "end": 7.24,
+   "words": [
+    {
+     "w": "paragraph",
+     "c": 1,
+     "start": 6.52,
+     "end": 7.24
+    }
+   ]
+  },
+  {
+   "text": "technique",
+   "start": 7.24,
+   "end": 8.12,
+   "words": [
+    {
+     "w": "technique",
+     "c": 1,
+     "start": 7.36,
+     "end": 8.12
+    }
+   ]
+  },
+  {
+   "text": "CT",
+   "start": 8.12,
+   "end": 8.68,
+   "words": [
+    {
+     "w": "CT",
+     "c": 1,
+     "start": 8.28,
+     "end": 8.68
+    }
+   ]
+  },
+  {
+   "text": "of the",
+   "start": 8.68,
+   "end": 8.96,
+   "words": [
+    {
+     "w": "of",
+     "c": 1,
+     "start": 8.72,
+     "end": 8.84
+    },
+    {
+     "w": "the",
+     "c": 1,
+     "start": 8.84,
+     "end": 8.96
+    }
+   ]
+  },
+  {
+   "text": "chest",
+   "start": 8.96,
+   "end": 9.28,
+   "words": [
+    {
+     "w": "chest",
+     "c": 1,
+     "start": 8.96,
+     "end": 9.28
+    }
+   ]
+  },
+  {
+   "text": "without",
+   "start": 9.28,
+   "end": 9.68,
+   "words": [
+    {
+     "w": "without",
+     "c": 1,
+     "start": 9.28,
+     "end": 9.68
+    }
+   ]
+  },
+  {
+   "text": "contrast",
+   "start": 9.68,
+   "end": 10.24,
+   "words": [
+    {
+     "w": "contrast",
+     "c": 1,
+     "start": 9.68,
+     "end": 10.24
+    }
+   ]
+  },
+  {
+   "text": "period",
+   "start": 10.24,
+   "end": 10.88,
+   "words": [
+    {
+     "w": "period",
+     "c": 1,
+     "start": 10.24,
+     "end": 10.88
+    }
+   ]
+  },
+  {
+   "text": "comparison.",
+   "start": 10.88,
+   "end": 11.92,
+   "words": [
+    {
+     "w": "comparison.",
+     "c": 1,
+     "start": 10.88,
+     "end": 11.92
+    }
+   ]
+  },
+  {
+   "text": "Chest",
+   "start": 11.92,
+   "end": 12.32,
+   "words": [
+    {
+     "w": "Chest",
+     "c": 1,
+     "start": 11.92,
+     "end": 12.32
+    }
+   ]
+  },
+  {
+   "text": "X-ray",
+   "start": 12.32,
+   "end": 12.68,
+   "words": [
+    {
+     "w": "X-ray",
+     "c": 1,
+     "start": 12.32,
+     "end": 12.68
+    }
+   ]
+  },
+  {
+   "text": "from",
+   "start": 12.68,
+   "end": 12.92,
+   "words": [
+    {
+     "w": "from",
+     "c": 1,
+     "start": 12.68,
+     "end": 12.92
+    }
+   ]
+  },
+  {
+   "text": "March",
+   "start": 12.92,
+   "end": 13.24,
+   "words": [
+    {
+     "w": "March",
+     "c": 1,
+     "start": 12.92,
+     "end": 13.24
+    }
+   ]
+  },
+  {
+   "text": "period",
+   "start": 13.24,
+   "end": 13.88,
+   "words": [
+    {
+     "w": "period",
+     "c": 1,
+     "start": 13.24,
+     "end": 13.88
+    }
+   ]
+  },
+  {
+   "text": "findings.",
+   "start": 13.88,
+   "end": 14.8,
+   "words": [
+    {
+     "w": "findings.",
+     "c": 1,
+     "start": 13.92,
+     "end": 14.8
+    }
+   ]
+  },
+  {
+   "text": "There is",
+   "start": 14.8,
+   "end": 15.2,
+   "words": [
+    {
+     "w": "There",
+     "c": 1,
+     "start": 14.8,
+     "end": 15.04
+    },
+    {
+     "w": "is",
+     "c": 1,
+     "start": 15.04,
+     "end": 15.2
+    }
+   ]
+  },
+  {
+   "text": "a",
+   "start": 15.2,
+   "end": 15.28,
+   "words": [
+    {
+     "w": "a",
+     "c": 1,
+     "start": 15.2,
+     "end": 15.28
+    }
+   ]
+  },
+  {
+   "text": "1.4cm",
+   "start": 15.28,
+   "end": 16.68,
+   "words": [
+    {
+     "w": "1.4cm",
+     "c": 1,
+     "start": 15.28,
+     "end": 16.68
+    }
+   ]
+  },
+  {
+   "text": "nodule in the",
+   "start": 16.68,
+   "end": 17.32,
+   "words": [
+    {
+     "w": "nodule",
+     "c": 1,
+     "start": 16.68,
+     "end": 17.12
+    },
+    {
+     "w": "in",
+     "c": 1,
+     "start": 17.12,
+     "end": 17.24
+    },
+    {
+     "w": "the",
+     "c": 1,
+     "start": 17.24,
+     "end": 17.32
+    }
+   ]
+  },
+  {
+   "text": "left",
+   "start": 17.32,
+   "end": 17.56,
+   "words": [
+    {
+     "w": "left",
+     "c": 1,
+     "start": 17.32,
+     "end": 17.56
+    }
+   ]
+  },
+  {
+   "text": "lower lobe",
+   "start": 17.56,
+   "end": 18.08,
+   "words": [
+    {
+     "w": "lower",
+     "c": 1,
+     "start": 17.56,
+     "end": 17.84
+    },
+    {
+     "w": "lobe",
+     "c": 1,
+     "start": 17.84,
+     "end": 18.08
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 18.08,
+   "end": 18.72,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 18.08,
+     "end": 18.72
+    }
+   ]
+  },
+  {
+   "text": "The right",
+   "start": 18.72,
+   "end": 19.16,
+   "words": [
+    {
+     "w": "The",
+     "c": 1,
+     "start": 18.76,
+     "end": 18.96
+    },
+    {
+     "w": "right",
+     "c": 1,
+     "start": 18.96,
+     "end": 19.16
+    }
+   ]
+  },
+  {
+   "text": "lung",
+   "start": 19.16,
+   "end": 19.4,
+   "words": [
+    {
+     "w": "lung",
+     "c": 1,
+     "start": 19.16,
+     "end": 19.4
+    }
+   ]
+  },
+  {
+   "text": "is clear",
+   "start": 19.4,
+   "end": 19.88,
+   "words": [
+    {
+     "w": "is",
+     "c": 1,
+     "start": 19.4,
+     "end": 19.56
+    },
+    {
+     "w": "clear",
+     "c": 1,
+     "start": 19.56,
+     "end": 19.88
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 19.88,
+   "end": 20.56,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 19.88,
+     "end": 20.56
+    }
+   ]
+  },
+  {
+   "text": "A",
+   "start": 20.56,
+   "end": 20.76,
+   "words": [
+    {
+     "w": "A",
+     "c": 1,
+     "start": 20.6,
+     "end": 20.76
+    }
+   ]
+  },
+  {
+   "text": "small right",
+   "start": 20.76,
+   "end": 21.28,
+   "words": [
+    {
+     "w": "small",
+     "c": 1,
+     "start": 20.76,
+     "end": 21.04
+    },
+    {
+     "w": "right",
+     "c": 1,
+     "start": 21.04,
+     "end": 21.28
+    }
+   ]
+  },
+  {
+   "text": "pleural",
+   "start": 21.28,
+   "end": 21.72,
+   "words": [
+    {
+     "w": "pleural",
+     "c": 1,
+     "start": 21.28,
+     "end": 21.72
+    }
+   ]
+  },
+  {
+   "text": "effusion",
+   "start": 21.72,
+   "end": 22.24,
+   "words": [
+    {
+     "w": "effusion",
+     "c": 1,
+     "start": 21.72,
+     "end": 22.24
+    }
+   ]
+  },
+  {
+   "text": "seen on the",
+   "start": 22.24,
+   "end": 22.72,
+   "words": [
+    {
+     "w": "seen",
+     "c": 1,
+     "start": 22.24,
+     "end": 22.48
+    },
+    {
+     "w": "on",
+     "c": 1,
+     "start": 22.48,
+     "end": 22.6
+    },
+    {
+     "w": "the",
+     "c": 1,
+     "start": 22.6,
+     "end": 22.72
+    }
+   ]
+  },
+  {
+   "text": "prior",
+   "start": 22.72,
+   "end": 23.08,
+   "words": [
+    {
+     "w": "prior",
+     "c": 1,
+     "start": 22.72,
+     "end": 23.08
+    }
+   ]
+  },
+  {
+   "text": "X-ray",
+   "start": 23.08,
+   "end": 23.4,
+   "words": [
+    {
+     "w": "X-ray",
+     "c": 0.73,
+     "start": 23.08,
+     "end": 23.4
+    }
+   ]
+  },
+  {
+   "text": "has",
+   "start": 23.4,
+   "end": 23.64,
+   "words": [
+    {
+     "w": "has",
+     "c": 1,
+     "start": 23.44,
+     "end": 23.64
+    }
+   ]
+  },
+  {
+   "text": "resolved.",
+   "start": 23.64,
+   "end": 24.12,
+   "words": [
+    {
+     "w": "resolved.",
+     "c": 1,
+     "start": 23.64,
+     "end": 24.12
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 24.12,
+   "end": 24.84,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 24.12,
+     "end": 24.84
+    }
+   ]
+  },
+  {
+   "text": "No",
+   "start": 24.84,
+   "end": 25.12,
+   "words": [
+    {
+     "w": "No",
+     "c": 1,
+     "start": 24.84,
+     "end": 25.12
+    }
+   ]
+  },
+  {
+   "text": "mediastinal",
+   "start": 25.12,
+   "end": 25.88,
+   "words": [
+    {
+     "w": "mediastinal",
+     "c": 1,
+     "start": 25.12,
+     "end": 25.88
+    }
+   ]
+  },
+  {
+   "text": "lymphadenopathy",
+   "start": 25.88,
+   "end": 26.88,
+   "words": [
+    {
+     "w": "lymphadenopathy",
+     "c": 1,
+     "start": 25.88,
+     "end": 26.88
+    }
+   ]
+  },
+  {
+   "text": "period. The",
+   "start": 26.88,
+   "end": 27.64,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 26.88,
+     "end": 27.48
+    },
+    {
+     "w": "The",
+     "c": 1,
+     "start": 27.52,
+     "end": 27.64
+    }
+   ]
+  },
+  {
+   "text": "heart",
+   "start": 27.64,
+   "end": 27.96,
+   "words": [
+    {
+     "w": "heart",
+     "c": 1,
+     "start": 27.64,
+     "end": 27.96
+    }
+   ]
+  },
+  {
+   "text": "size is",
+   "start": 27.96,
+   "end": 28.4,
+   "words": [
+    {
+     "w": "size",
+     "c": 1,
+     "start": 27.96,
+     "end": 28.24
+    },
+    {
+     "w": "is",
+     "c": 1,
+     "start": 28.24,
+     "end": 28.4
+    }
+   ]
+  },
+  {
+   "text": "normal.",
+   "start": 28.4,
+   "end": 28.76,
+   "words": [
+    {
+     "w": "normal.",
+     "c": 1,
+     "start": 28.4,
+     "end": 28.76
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 28.76,
+   "end": 29.44,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 28.76,
+     "end": 29.44
+    }
+   ]
+  },
+  {
+   "text": "Impression",
+   "start": 29.44,
+   "end": 30.28,
+   "words": [
+    {
+     "w": "Impression",
+     "c": 1,
+     "start": 29.44,
+     "end": 30.28
+    }
+   ]
+  },
+  {
+   "text": "1.4cm",
+   "start": 30.28,
+   "end": 31.76,
+   "words": [
+    {
+     "w": "1.4cm",
+     "c": 1,
+     "start": 30.28,
+     "end": 31.76
+    }
+   ]
+  },
+  {
+   "text": "left.",
+   "start": 31.76,
+   "end": 32.04,
+   "words": [
+    {
+     "w": "left.",
+     "c": 1,
+     "start": 31.76,
+     "end": 32.04
+    }
+   ]
+  },
+  {
+   "text": "Lower",
+   "start": 32.04,
+   "end": 32.32,
+   "words": [
+    {
+     "w": "Lower",
+     "c": 1,
+     "start": 32.04,
+     "end": 32.32
+    }
+   ]
+  },
+  {
+   "text": "lobe",
+   "start": 32.32,
+   "end": 32.56,
+   "words": [
+    {
+     "w": "lobe",
+     "c": 1,
+     "start": 32.32,
+     "end": 32.56
+    }
+   ]
+  },
+  {
+   "text": "nodule",
+   "start": 32.56,
+   "end": 33.08,
+   "words": [
+    {
+     "w": "nodule",
+     "c": 1,
+     "start": 32.56,
+     "end": 33.08
+    }
+   ]
+  },
+  {
+   "text": "period.",
+   "start": 33.08,
+   "end": 33.64,
+   "words": [
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 33.08,
+     "end": 33.64
+    }
+   ]
+  },
+  {
+   "text": "Recommend",
+   "start": 33.64,
+   "end": 34.28,
+   "words": [
+    {
+     "w": "Recommend",
+     "c": 1,
+     "start": 33.64,
+     "end": 34.28
+    }
+   ]
+  },
+  {
+   "text": "follow",
+   "start": 34.28,
+   "end": 34.64,
+   "words": [
+    {
+     "w": "follow",
+     "c": 1,
+     "start": 34.28,
+     "end": 34.64
+    }
+   ]
+  },
+  {
+   "text": "up",
+   "start": 34.64,
+   "end": 34.88,
+   "words": [
+    {
+     "w": "up",
+     "c": 1,
+     "start": 34.68,
+     "end": 34.88
+    }
+   ]
+  },
+  {
+   "text": "CT",
+   "start": 34.88,
+   "end": 35.28,
+   "words": [
+    {
+     "w": "CT",
+     "c": 1,
+     "start": 34.88,
+     "end": 35.28
+    }
+   ]
+  },
+  {
+   "text": "in three",
+   "start": 35.28,
+   "end": 35.64,
+   "words": [
+    {
+     "w": "in",
+     "c": 1,
+     "start": 35.28,
+     "end": 35.44
+    },
+    {
+     "w": "three",
+     "c": 1,
+     "start": 35.44,
+     "end": 35.64
+    }
+   ]
+  },
+  {
+   "text": "months.",
+   "start": 35.64,
+   "end": 36,
+   "words": [
+    {
+     "w": "months.",
+     "c": 1,
+     "start": 35.64,
+     "end": 36
+    }
+   ]
+  },
+  {
+   "text": "Period.",
+   "start": 36,
+   "end": 36.64,
+   "words": [
+    {
+     "w": "Period.",
+     "c": 1,
+     "start": 36,
+     "end": 36.64
+    }
+   ]
+  },
+  {
+   "text": "Resolved. Right.",
+   "start": 36.64,
+   "end": 37.48,
+   "words": [
+    {
+     "w": "Resolved.",
+     "c": 1,
+     "start": 36.64,
+     "end": 37.24
+    },
+    {
+     "w": "Right.",
+     "c": 1,
+     "start": 37.24,
+     "end": 37.48
+    }
+   ]
+  },
+  {
+   "text": "Pleural",
+   "start": 37.48,
+   "end": 37.88,
+   "words": [
+    {
+     "w": "Pleural",
+     "c": 1,
+     "start": 37.48,
+     "end": 37.88
+    }
+   ]
+  },
+  {
+   "text": "effusion period.",
+   "start": 37.88,
+   "end": 39.8,
+   "words": [
+    {
+     "w": "effusion",
+     "c": 1,
+     "start": 37.88,
+     "end": 38.32
+    },
+    {
+     "w": "period.",
+     "c": 1,
+     "start": 38.32,
+     "end": 38.96
+    }
+   ]
+  }
+ ],
+ "seconds": 38.91,
+ "wordBoost": [
+  "hydralazine",
+  "hydroxyzine",
+  "empagliflozin",
+  "fluticasone",
+  "cholecystectomy",
+  "cholelithiasis",
+  "bupivacaine",
+  "cefazolin",
+  "lymphadenopathy",
+  "pneumoperitoneum",
+  "Walter",
+  "Brennan"
+ ]
+}
