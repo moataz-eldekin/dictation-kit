@@ -2,7 +2,7 @@
 
 An open-source clinical dictation app built on the [Sully API](https://sully.ai/api). A clinician speaks a radiology report, an operative note, a consult letter or a progress note and sees the words appear as [Sully Streaming](https://docs.sully.ai/streaming-transcription.md) hears them. Plain code runs the spoken commands ("Findings", "new paragraph", "scratch that", "go back to plan") and files every sentence under its heading. The clinician keeps their own words, or has [Sully Note Generation](https://docs.sully.ai/note-generation-v3.md) tidy them with one rule: the clinician's words, nothing added. Plain code then checks the note against what was dictated: numbers, doses, sides, negatives and medicines kept, nothing added, nothing dropped. The clinician reviews the note next to the transcript and signs it.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/dictation) (capped at 30 live Sully calls a day and 3-minute streams; after that the samples open their saved results and Clean up replays a recorded note), [video walkthrough](https://youtu.be/Bh95hmC9OCU).
+**Try it:** [live demo](https://sullybuild.vercel.app/dictation) (capped at 30 live Sully calls a day and 3-minute streams; after that the samples open their saved results and Clean up replays a recorded note), [video walkthrough](https://youtu.be/J6Rsv5v_7Z8).
 
 <p>
   <img src="docs/screenshots/live.png" alt="Live dictation: final words in black, the words Sully is still hearing in grey, and the sentences filed under their headings as they are spoken" width="820">
